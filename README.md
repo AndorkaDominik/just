@@ -1,7 +1,8 @@
 # Junior állások feed
 
 A GitHub Actions 6 óránként lefuttatja a `scrape.py`-t, ami a [JobSpy](https://github.com/speedyapply/JobSpy)
-könyvtárral junior fejlesztői állásokat gyűjt az Indeed HU-ról és a LinkedInről (Budapest),
+könyvtárral junior fejlesztői állásokat gyűjt az Indeed HU-ról, a LinkedInről és a Google Jobsból (Budapest),
+valamint az Arbeitnow és a Remotive nyilvános API-jából,
 és az eredményt a `jobs.json` fájlba menti. Az iPhone-widget ezt a fájlt olvassa:
 
     https://raw.githubusercontent.com/<felhasználónév>/<repó>/main/jobs.json
